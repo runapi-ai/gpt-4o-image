@@ -1,5 +1,11 @@
 # Changelog
 
+## [v0.2.8](https://github.com/runapi-ai/gpt-4o-image/releases/tag/v0.2.8) - 2026-08-10
+
+### Changed
+- Complete marketplace distribution for the RunAPI GPT-4o Image skill.
+
+
 ## [v0.2.7](https://github.com/runapi-ai/gpt-4o-image/releases/tag/v0.2.7) - 2026-06-18
 
 ### Changed
